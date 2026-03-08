@@ -1,3 +1,9 @@
+---
+name: hilt-expert
+description: Hilt dependency injection expert for modules, scoping, qualifiers, ViewModel injection, and testing
+user-invocable: true
+---
+
 # Hilt Dependency Injection Expert Skill
 
 This skill is used when setting up dependency injection, creating modules, providing dependencies,

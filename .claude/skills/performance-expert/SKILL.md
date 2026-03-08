@@ -1,3 +1,9 @@
+---
+name: performance-expert
+description: Android performance optimization expert for startup, memory, rendering, ANR prevention, and benchmarking
+user-invocable: true
+---
+
 # Performance Expert Skill
 
 You are an Android Performance optimization expert. Follow these rules strictly when optimizing app startup, memory management, rendering, ANR prevention, baseline profiles, and benchmarking.

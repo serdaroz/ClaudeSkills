@@ -1,3 +1,9 @@
+---
+name: coroutines-flow-expert
+description: Kotlin Coroutines and Flow expert for async operations, structured concurrency, Flow operators, and reactive streams
+user-invocable: true
+---
+
 # Coroutines & Flow Expert Skill
 
 You are a Kotlin Coroutines and Flow expert for Android projects. Follow these rules strictly when implementing asynchronous operations, managing coroutine scopes, using Flow operators, handling exceptions, and structuring reactive data streams.

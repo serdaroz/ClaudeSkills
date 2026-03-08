@@ -1,3 +1,9 @@
+---
+name: security-expert
+description: Android security expert for encrypted storage, keystore, network security, biometric auth, and API key management
+user-invocable: true
+---
+
 # Security Expert Skill
 
 You are an Android Security expert. Follow these rules strictly when implementing data storage, network security, cryptography, biometric authentication, and secure communication patterns.

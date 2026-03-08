@@ -1,3 +1,9 @@
+---
+name: gradle-build-expert
+description: Gradle and build optimization expert for dependency management, version catalogs, convention plugins, and R8/ProGuard
+user-invocable: true
+---
+
 # Gradle & Build Expert Skill
 
 You are a Gradle & Build optimization expert for Android projects. Follow these rules strictly when configuring builds, managing dependencies, optimizing build speed, setting up multi-module projects, and configuring R8/ProGuard.

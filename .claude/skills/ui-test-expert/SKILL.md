@@ -1,3 +1,9 @@
+---
+name: ui-test-expert
+description: Compose UI testing expert for test rules, finders, assertions, actions, synchronization, and testing patterns
+user-invocable: true
+---
+
 # UI Test Expert Skill
 
 This skill is used when writing UI tests (instrumented tests) for Jetpack Compose screens.

@@ -1,3 +1,9 @@
+---
+name: clean-arch-expert
+description: Android Clean Architecture expert for designing features, layers, repository patterns, use cases, and architectural decisions
+user-invocable: true
+---
+
 # Clean Architecture Expert Skill
 
 This skill is used when designing features, creating layers, setting up repository patterns,

@@ -1,3 +1,9 @@
+---
+name: compose-expert
+description: Jetpack Compose expert for creating components, screens, state management, side effects, and performance optimization
+user-invocable: true
+---
+
 # Compose Expert Skill
 
 This skill is used when creating components/screens with Jetpack Compose.

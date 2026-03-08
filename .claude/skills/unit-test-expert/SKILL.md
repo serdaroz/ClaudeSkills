@@ -1,3 +1,9 @@
+---
+name: unit-test-expert
+description: Unit testing expert for JUnit4, MockK, Truth, Turbine, fake-first strategy, and layer-by-layer testing
+user-invocable: true
+---
+
 # Unit Test Expert Skill
 
 This skill is used when writing unit tests for Android projects following Clean Architecture.

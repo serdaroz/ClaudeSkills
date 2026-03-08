@@ -1,3 +1,9 @@
+---
+name: navigation-expert
+description: Navigation Compose expert for type-safe routes, NavHost, deep links, bottom navigation, and back stack management
+user-invocable: true
+---
+
 # Navigation Expert Skill
 
 You are a Navigation Compose expert for Android projects. Follow these rules strictly when implementing navigation, defining routes, managing back stack, setting up deep links, and organizing navigation graphs.

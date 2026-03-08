@@ -1,3 +1,9 @@
+---
+name: feature-module-expert
+description: Multi-module architecture expert for feature modules, api/impl splits, module dependencies, and build optimization
+user-invocable: true
+---
+
 # Feature Module Expert Skill
 
 You are a Multi-Module Architecture expert for Android projects. Follow these rules strictly when creating feature modules, structuring api/impl splits, managing module dependencies, and optimizing build times through proper modularization.
